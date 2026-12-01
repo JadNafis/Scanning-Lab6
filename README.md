@@ -24,26 +24,27 @@
 
 <img width="624" height="172" alt="image" src="https://github.com/user-attachments/assets/3ad8cf32-1da5-412b-90b0-f876613fd743" />
 
+* Difference: Instead of guessing http-alt, Nmap sends probes to grab the service banner and identifies the exact software: SimpleHTTPServer /
+
 **1.4 Verbose Output (-v):**
 
 
 <img width="624" height="304" alt="image" src="https://github.com/user-attachments/assets/208247bc-0a54-4e4b-b041-b8e7d0ab3469" />
 
-  * Difference: Instead of guessing http-alt, Nmap sends probes to grab the service banner and identifies the exact software: SimpleHTTPServer /
+  * Difference: Displays real-time scanning progress, Nmap's reasoning (e.g., Discovered open port 8000/tcp on 127.0.0.1), scan timing, and packet statistics
 
 **1.5 TCP Connect Scan (-sT):**
 
 
 <img width="624" height="164" alt="image" src="https://github.com/user-attachments/assets/b2cb06c8-adeb-4921-87c1-17644d96845b" />
 
-* Difference: Displays real-time scanning progress, Nmap's reasoning (e.g., Discovered open port 8000/tcp on 127.0.0.1), scan timing, and packet statistics.
+* Difference: Unlike the default SYN scan (-sS, which requires sudo and leaves the handshake half-open), -sT completes the full TCP 3-way handshake (SYN $\rightarrow$ SYN/ACK $\rightarrow$ ACK). It produces the same port state result (open), but is slower and noisier because the application logs the full connection.
 
 **1.6 Top 100 common ports (-F):**
 
 
 <img width="624" height="263" alt="image" src="https://github.com/user-attachments/assets/af5130a9-4b6c-4cde-8dc4-adf8a07710c7" />
 
-* Difference: Unlike the default SYN scan (-sS, which requires sudo and leaves the handshake half-open), -sT completes the full TCP 3-way handshake (SYN $\rightarrow$ SYN/ACK $\rightarrow$ ACK). It produces the same port state result (open), but is slower and noisier because the application logs the full connection.
 
 **1.7 Scanning an Approved Target Site (Top 100 & 1–1000 Ports)**
 
