@@ -162,10 +162,21 @@
 
 **Q2: What vulnerabilities are likely present based on the version?**
 
-* vsftpd 2.3.4 (21/tcp): Associated with CVE-2011-2523, a well-known compromised source backdoor that opens a listening shell when triggered during FTP authentication.
-* OpenSSH 5.3p1 (22/tcp): An outdated release that can expose older cryptographic configurations and has been studied alongside username enumeration weaknesses such as CVE-2018-15473 (depending on exact build/patches).
-* Apache 2.2.8 (80/tcp): An old, end-of-life HTTP server version associated with historical flaws such as CVE-2011-3192 (Apache HTTP Server byte-range denial of service) and legacy module issues.
-* Windows 7 SP1 SMB (139/tcp & 445/tcp): Windows 7 SP1 (build 7601) is end-of-life and, if unpatched with SMBv1 active, is famously associated with MS17-010 / CVE-2017-0144 (EternalBlue) remote code execution.
+* **vsftpd 2.3.4 (21/tcp):**
+  
+  * Associated with CVE-2011-2523, a well-known compromised source backdoor that opens a listening shell when triggered during FTP authentication.
+  
+* **OpenSSH 5.3p1 (22/tcp)**:
+  
+  * An outdated release that can expose older cryptographic configurations and has been studied alongside username enumeration weaknesses such as CVE-2018-15473 (depending on exact build/patches).
+  
+* **Apache 2.2.8 (80/tcp)**:
+  
+  * An old, end-of-life HTTP server version associated with historical flaws such as CVE-2011-3192 (Apache HTTP Server byte-range denial of service) and legacy module issues.
+  
+* **Windows 7 SP1 SMB (139/tcp & 445/tcp):**
+  
+  * Windows 7 SP1 (build 7601) is end-of-life and, if unpatched with SMBv1 active, is famously associated with MS17-010 / CVE-2017-0144 (EternalBlue) remote code execution.
 
 **Q3: Which one is the highest risk and why?**
 
