@@ -11,17 +11,21 @@
 
 **1.1 Environment and Local HTTP Server Setup**
 
+
 <img width="624" height="232" alt="image" src="https://github.com/user-attachments/assets/b8ed25e8-587e-4194-a9da-a7d0c5468980" />
 
 **1.2 Basic Port Scan**
 
-<img width="975" height="320" alt="image" src="https://github.com/user-attachments/assets/398c8b05-b577-412f-b06e-67bd119d09d1" />
+
+<img width="624" height="320" alt="image" src="https://github.com/user-attachments/assets/398c8b05-b577-412f-b06e-67bd119d09d1" />
 
 **1.3 Service & Version Detection (-sV)**
+
 
 <img width="624" height="172" alt="image" src="https://github.com/user-attachments/assets/3ad8cf32-1da5-412b-90b0-f876613fd743" />
 
 **1.4 Verbose Output (-v):**
+
 
 <img width="624" height="304" alt="image" src="https://github.com/user-attachments/assets/208247bc-0a54-4e4b-b041-b8e7d0ab3469" />
 
@@ -29,11 +33,13 @@
 
 **1.5 TCP Connect Scan (-sT):**
 
+
 <img width="624" height="164" alt="image" src="https://github.com/user-attachments/assets/b2cb06c8-adeb-4921-87c1-17644d96845b" />
 
 * Difference: Displays real-time scanning progress, Nmap's reasoning (e.g., Discovered open port 8000/tcp on 127.0.0.1), scan timing, and packet statistics.
 
 **1.6 Top 100 common ports (-F):**
+
 
 <img width="624" height="263" alt="image" src="https://github.com/user-attachments/assets/af5130a9-4b6c-4cde-8dc4-adf8a07710c7" />
 
@@ -43,13 +49,16 @@
 
 * **Top 100 common ports (-F):**
   
+  
   **<img width="624" height="263" alt="image" src="https://github.com/user-attachments/assets/25743a4f-48ac-414f-886d-b33f76783f33" />**
 
 * **Ports 1 through 1000 (-p 1-1000):**
   
+  
   **<img width="624" height="199" alt="image" src="https://github.com/user-attachments/assets/d97f3cd4-0ec9-4025-a8f7-2df19e7ae7c3" />**
 
 * **Aggressive Scan (-A): Combines OS detection, version detection, script scanning, and traceroute (nmap -A -T4 scanme.nmap.org)**
+  
   
   **<img width="975" height="684" alt="image" src="https://github.com/user-attachments/assets/69b2768f-2501-493c-af40-d6a9aaaff569" />**
 
@@ -60,9 +69,11 @@
 
 **1.0 Launch the Metasploit console in Kali:**
 
+
 <img width="433" height="451" alt="image" src="https://github.com/user-attachments/assets/5a3ad2a3-32f8-4e78-9af4-acc54c1afa0d" />
 
 **1.2 Search for port scanning modules:**
+
 
 <img width="975" height="435" alt="image" src="https://github.com/user-attachments/assets/076f81ae-4485-4abe-a447-c56566bf61aa" />
 
@@ -74,6 +85,7 @@
 
 * **Command:** 'show option,set RHOSTS 127.0.0.1,set PORTS 8000,set THREADS 20'
 * **Command:** 'Run'
+  
 
 <img width="975" height="722" alt="image" src="https://github.com/user-attachments/assets/1a56af24-c051-4f69-8ac6-7925e0907760" />
 
@@ -86,35 +98,42 @@
 
 **1.1 Analyse packet1.pcap and find the flag**
 
+
 <img width="975" height="860" alt="image" src="https://github.com/user-attachments/assets/3303f397-d681-41a9-b2db-3e11ac17d673" />
 
 **1.2 Copy the data and encode the hexadecimal to text using https://cryptii.com/pipes/hex-decoder/**
 
 * **The text**: 'U1VDVEYyMDIze2FpX2lzX2Nvb2x9'
+  
 
 <img width="662" height="709" alt="image" src="https://github.com/user-attachments/assets/d995933e-2216-4021-9f7d-ff95fcae36cc" />
 
 **1.3** Copy the text and decode to base64 format using https://www.base64decode.org/**
 
-* **Flag**: 'SUCTF2023{ai_is_cool}' 
+* **Flag**: 'SUCTF2023{ai_is_cool}'
+  
 
 <img width="692" height="704" alt="image" src="https://github.com/user-attachments/assets/9567e296-bb57-4129-ad99-ecedf96e5a95" />
 
 **2.0 Analyse packet2.pcap and find the flag**
 
-* Find the keyword**: 'ftp-data'
+* **Find the keyword**: 'ftp-data'
+  
 
 <img width="811" height="650" alt="image" src="https://github.com/user-attachments/assets/e1a66184-5b06-4932-a5bf-df6274126377" />
 
 **2.1 Right-click on the data packet and choose follow, then click TCP stream**
 
+
 <img width="811" height="608" alt="image" src="https://github.com/user-attachments/assets/713b7a39-abfa-48c6-9845-56dfa21bea5c" />
 
 **2.2 Copy the URL and paste it into Firefox**
 
+
 <img width="975" height="200" alt="image" src="https://github.com/user-attachments/assets/4f9395cf-96af-40e9-afe9-83d0a0ddc3ab" />
 
 **2.3 The Flag:**
+
 
 <img width="975" height="459" alt="image" src="https://github.com/user-attachments/assets/45433908-9cb8-40ff-a897-b856b33cad68" />
 
@@ -166,6 +185,52 @@
 
 
 **4.0 Identify the OS (OS Fingerprinting) - TTL**
+* Image 1 (ttl=64): Linux / Unix — Ping output from localhost shows ttl=64 with zero hops, matching a Linux/Unix host.
+* Image 2 (Time to live: 255): Cisco IOS / Network Device — Wireshark ICMP detail shows Time to live: 255, matching a network router or switch stack.
+* Image 3 (ttl=128): Windows — Ping reply shows ttl=128, matching a Windows host.
+
+**5.0 Analyse the Nessus file**
+
+<img width="1600" height="520" alt="WhatsApp Image 2026-12-02 at 00 38 41" src="https://github.com/user-attachments/assets/22800d05-816d-4adf-8a4e-fbcfcf2016f9" />
+
+
+<img width="1600" height="638" alt="WhatsApp Image 2026-12-02 at 00 38 51" src="https://github.com/user-attachments/assets/1e768f9e-dce8-47b1-a890-194a7a266d87" />
+
+**Q1: What is the affected Port number?**
+
+* Port 8009
+
+**Q2: What is the affected protocol?**
+
+* TCP transport protocol running the AJP13 (Apache JServ Protocol v1.3) service (8009 / tcp / ajp13), which Nessus explicitly confirmed it exploited in the scan output.
+
+**Q3: What is the CVSS Score of the vulnerability found?**
+
+* CVSS v3.0 Base Score: 9.8 (Critical severity)
+
+* CVSS v3.0 Vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+* CVSS v3.0 Temporal Score: 8.8
+
+* CVSS v2.0 Base Score: 7.5 (Temporal: 5.9)
+
+**Q4: Can you find any exploit related to this vulnerability?**
+
+* Yes—Nessus lists Exploit Available: true, Exploit Ease: Exploits are available, and Exploited by Nessus: true. Public exploits and proof-of-concept (PoC) scripts are widely available for authorized security testing and lab environments:
+* Metasploit Framework: Ghostcat file read/inclusion module exploiting CVE-2020-1938.
+* Exploit-DB: EDB-49039 — Apache Tomcat - AJP 'Ghostcat' File Read/Inclusion (Metasploit).
+* GitHub PoCs: Multiple Python scripts for testing arbitrary file read/inclusion (such as reading
+
+**Q5: Find a CVE for this vulnerability.**
+
+* CVE-2020-1938 (the primary Apache Tomcat "Ghostcat" AJP file read/inclusion vulnerability)
+
+* CVE-2020-1745 (the related AJP file inclusion vulnerability in Red Hat Undertow)
+
+
+
+
+
 
 
 
